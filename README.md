@@ -41,14 +41,14 @@ Things I’m building, maintaining, and experimenting with across my personal re
 <!-- PROJECTS:START -->
 | Project | Description | Language |
 |---|---|---|
+| [tidepull-plugins](https://github.com/boy-offi9-inc/tidepull-plugins) | Official plugin ecosystem for Tidepull — drop-in extractors and authoring helpers that extend the zero-dependency media downloader to any site, stream or source. | TypeScript |
+| [Tidepull](https://github.com/boy-offi9-inc/Tidepull) | A minimal, zero-dependency media downloader — HLS & DASH, yt-dlp-style format selection, resumable downloads, subtitles and a plugin API for any site. One small CLI, stdlib only. | TypeScript |
 | [hexforge-gateway](https://github.com/boy-offi9-inc/hexforge-gateway) | Self-hosted reverse-engineering workspace API — orchestrates jadx/apktool/adb/frida/APKiD via a job & workflow engine, exposed as native MCP tools for Claude. No cloud required. | TypeScript |
 | [mexaroot](https://github.com/boy-offi9-inc/mexaroot) | One authenticated daemon linking Termux, proot distros and your PC — remote exec, interactive shells, file transfer, keep-alive. | Go |
-| [Tidepull](https://github.com/boy-offi9-inc/Tidepull) | A minimal, from-scratch media downloader library: extractor plugins, yt-dlp-style format selection, resumable downloads. | TypeScript |
 | [scifi-ui-kit](https://github.com/boy-offi9-inc/scifi-ui-kit) | Sci-fi UI for Android: chamfered HUD panels and glitch text, drawn on Canvas with no GIFs or Lottie. Works in XML Views and Jetpack Compose. | Kotlin |
 | [scifi-kit-demo](https://github.com/boy-offi9-inc/scifi-kit-demo) | Demo app for SciFiKit, a library of sci-fi HUD components for Android drawn on Canvas. | Kotlin |
 | [matrix-rain-demo](https://github.com/boy-offi9-inc/matrix-rain-demo) | Working example of matrix-rain-view in a real Android layout. | Kotlin |
 | [isomorphic-unzip](https://github.com/boy-offi9-inc/isomorphic-unzip) | Maintained drop-in replacement for the abandoned isomorphic-unzip — same API (getBuffer, string/RegExp/function matching), powered internally by fflate instead of a yauzl+zip.js split that never actually reached parity between Node and browser. | JavaScript |
-| [tidepull-plugins](https://github.com/boy-offi9-inc/tidepull-plugins) | Official plugins and authoring helpers for Tidepull - the plugins monorepo. | TypeScript |
 | [btch-downloader-api](https://github.com/boy-offi9-inc/btch-downloader-api) | No-auth REST API wrapping btch-downloader — 16 platform endpoints (TikTok, Instagram, YouTube, Spotify, and more) behind a config-driven platform registry. | JavaScript |
 | [matrix-rain-view](https://github.com/boy-offi9-inc/matrix-rain-view) | Matrix digital rain for Android — a live Canvas View + Jetpack Compose composable. Runtime-configurable, touch-reactive, delta-time smooth. No GIFs, no assets. | Kotlin |
 | [apk-unravel](https://github.com/boy-offi9-inc/apk-unravel) | Decompile any APK into one readable report — permissions by risk, exported components, deep links, native libs, and URL/secret scanning. Works on Termux. | JavaScript |
