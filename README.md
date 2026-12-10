@@ -53,7 +53,6 @@ Things I’m building, maintaining, and experimenting with across my personal re
 | [btch-downloader-api](https://github.com/boy-offi9-inc/btch-downloader-api) | No-auth REST API wrapping btch-downloader — 16 platform endpoints (TikTok, Instagram, YouTube, Spotify, and more) behind a config-driven platform registry. | JavaScript |
 | [tidepull-plugins](https://github.com/boy-offi9-inc/tidepull-plugins) | Official plugin ecosystem for Tidepull — drop-in site extractors. | TypeScript |
 | [Tidepull](https://github.com/boy-offi9-inc/Tidepull) | A minimal, zero-dependency media downloader — HLS & DASH, yt-dlp-style format selection, resumable downloads, subtitles and a plugin API for any site. One small CLI, stdlib only. | TypeScript |
-| [org-website](https://github.com/boy-offi9-inc/org-website) | Placeholder page for org.boy-offi9-inc.my.id | HTML |
 | [apk-unravel](https://github.com/boy-offi9-inc/apk-unravel) | Decompile any APK into one readable report — permissions by risk, exported components, deep links, native libs, and URL/secret scanning. Works on Termux. | JavaScript |
 | [walkable-portfolio](https://github.com/Boy-Offi9/walkable-portfolio) | A first-person, walkable 3D portfolio built with three.js and Vite. Day and night cycle, live weather, generated music, and one config file for all content. | JavaScript |
 | [portfolio-template](https://github.com/Boy-Offi9/portfolio-template) |  forkable, editorial-style portfolio template — one config file (site.js), Vite + React + Tailwind, no CMS or backend required. | JavaScript |
