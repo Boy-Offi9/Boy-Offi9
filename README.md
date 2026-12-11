@@ -14,12 +14,12 @@
 
 ## About
 
-I build developer tools, Android libraries and reverse-engineering infrastructure — and the odd experiment on a phone running Termux.
+I build software across the stack — developer tools, Android libraries, reverse-engineering infrastructure, APIs, automation. Self-taught, and much of it happens on a phone running Termux. Nothing is black box.
 
 <details>
 <summary>More</summary>
 
-I work across developer tooling, Android systems and reverse engineering. When something doesn't make sense, I take it apart until it does.
+I move between full-stack development, backend APIs, Android, automation, Linux and reverse engineering — whatever is interesting enough to learn from. When something doesn't make sense, I take it apart until it does.
 
 </details>
 
