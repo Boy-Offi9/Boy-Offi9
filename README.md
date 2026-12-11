@@ -1,38 +1,33 @@
-## Hey there! 👋 I'm Boy Offi9
+# Boy Offi9
 
 <p align="center">
   <img src="https://i.ibb.co/Fq6jbfNX/file-00000000307471fdbc6b1b7d41fd5e5b.png" width="150" height="150" style="border-radius:50%;" />
 </p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Self-taught+Developer+%E2%80%A2+Builder+%E2%80%A2+Curious+Engineer)](https://github.com/Boy-Offi9)
-
 <p align="center">
   <a href="#about"><strong>About</strong></a> •
   <a href="#projects"><strong>Projects</strong></a> •
-  <a href="#stack"><strong>Stack</strong></a> •
   <a href="#now"><strong>Now</strong></a>
 </p>
 
 ---
 
-## 🎯 About
+## About
 
-I build software, explore systems, and turn ideas into working tools.
+Backend developer. I write tools, libraries and small services — mostly the unglamorous kind that other software builds on. Much of it happens on a phone running Termux.
 
 <details>
-<summary>How I work</summary>
+<summary>More</summary>
 
-My work moves between full-stack development, backend APIs, Android, automation, Linux, reverse engineering, and whatever else is interesting enough to learn from. I prefer learning by making, breaking, fixing, and refining the process as I go.
-
-> Understand → Build → Break → Improve → Repeat
+I work across backend APIs, developer tooling and Android. When something doesn't make sense, I take it apart until it does.
 
 </details>
 
 ---
 
-## 🚀 Projects
+## Projects
 
-Things I’m building, maintaining, and experimenting with across my personal repos and the [Boy Offi9 Inc.](https://github.com/boy-offi9-inc) organization.
+Things I'm building and maintaining across my personal repos and the [Boy Offi9 Inc.](https://github.com/boy-offi9-inc) organization.
 
 <details>
 <summary>Full project index</summary>
@@ -63,53 +58,15 @@ Things I’m building, maintaining, and experimenting with across my personal re
 
 ---
 
-## 🧠 Stack
-
-<details>
-<summary>What I reach for</summary>
-<br>
-
-I don’t really believe in a fixed tech stack — I like the right tool for the job.
-
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Terminal-4EAA25?style=for-the-badge&logo=gnome-terminal&logoColor=white" />
-</p>
-
-</details>
-
----
-
-## 🔬 Right now
+## Now
 
 <details>
 <summary>Open the log</summary>
 <br>
 
-- 🧩 Building practical tools and experiments
-- 📱 Exploring Android and mobile systems
-- 🐧 Spending too much time around Linux and Termux
-- 🔍 Learning by reverse engineering things I don’t understand yet
-- 🧪 Turning random ideas into working software
+- Building tools and small libraries
+- Working in Android and mobile systems
+- Reverse engineering things I don't understand yet
 
 </details>
 
----
-
-## ⚡ Philosophy
-
-```text
-Build first. Learn by doing. Improve continuously.
-```
-
----
-
-```md
-> Public repos share knowledge. Private repos hold stories.
-```
