@@ -14,8 +14,7 @@
 
 ## About
 
-I build software across the stack — developer tools, Android libraries, reverse-engineering infrastructure, APIs, automation. Self-taught, and much of it happens on a phone running Termux. Nothing is black box.
-
+I build software across the stack — developer tools, Android libraries, reverse-engineering infrastructure, APIs, automation. Self-taught, and much of it happens on a phone running Termux.
 <details>
 <summary>More</summary>
 
