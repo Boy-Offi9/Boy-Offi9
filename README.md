@@ -14,12 +14,12 @@
 
 ## About
 
-Backend developer. I write tools, libraries and small services — mostly the unglamorous kind that other software builds on. Much of it happens on a phone running Termux.
+I build developer tools, Android libraries and reverse-engineering infrastructure — and the odd experiment on a phone running Termux.
 
 <details>
 <summary>More</summary>
 
-I work across backend APIs, developer tooling and Android. When something doesn't make sense, I take it apart until it does.
+I work across developer tooling, Android systems and reverse engineering. When something doesn't make sense, I take it apart until it does.
 
 </details>
 
