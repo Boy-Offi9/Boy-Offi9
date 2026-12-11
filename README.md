@@ -1,7 +1,7 @@
 # Boy Offi9
 
 <p align="center">
-  <img src="https://i.ibb.co/Fq6jbfNX/file-00000000307471fdbc6b1b7d41fd5e5b.png" width="150" height="150" style="border-radius:50%;" />
+  <img src="assets/avatar.png" width="150" height="150" style="border-radius:50%;" />
 </p>
 
 <p align="center">
