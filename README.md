@@ -48,9 +48,9 @@ Things I'm building and maintaining across my personal repos and the [Boy Offi9 
 | [tidepull-plugins](https://github.com/boy-offi9-inc/tidepull-plugins) | Official plugin ecosystem for Tidepull — drop-in site extractors. | TypeScript |
 | [Tidepull](https://github.com/boy-offi9-inc/Tidepull) | A minimal, zero-dependency media downloader — HLS & DASH, yt-dlp-style format selection, resumable downloads, subtitles and a plugin API for any site. One small CLI, stdlib only. | TypeScript |
 | [apk-unravel](https://github.com/boy-offi9-inc/apk-unravel) | Decompile any APK into one readable report — permissions by risk, exported components, deep links, native libs, and URL/secret scanning. Works on Termux. | JavaScript |
+| [Contributor-Codex](https://github.com/Boy-Offi9/Contributor-Codex) | Turn GitHub data into customizable visual cards for profiles, contributors, repositories, and organizations. | JavaScript |
 | [walkable-portfolio](https://github.com/Boy-Offi9/walkable-portfolio) | A first-person, walkable 3D portfolio built with three.js and Vite. Day and night cycle, live weather, generated music, and one config file for all content. | JavaScript |
 | [portfolio-template](https://github.com/Boy-Offi9/portfolio-template) |  forkable, editorial-style portfolio template — one config file (site.js), Vite + React + Tailwind, no CMS or backend required. | JavaScript |
-| [Contributor-Codex](https://github.com/Boy-Offi9/Contributor-Codex) | Turn GitHub data into customizable visual cards for profiles, contributors, repositories, and organizations. | JavaScript |
 <!-- PROJECTS:END -->
 
 </details>
